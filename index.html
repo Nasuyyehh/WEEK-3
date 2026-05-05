@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>TransitEase</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">TransitEase</div>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <nav id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="route.html">Route</a>
+    <a href="fare.html">Fare</a>
+    <a href="map.html">Map</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>TransitEase</h1>
+  <p>Your smart guide to faster, cheaper, and stress-free commuting</p>
+
+  <div class="search-container">
+    <div class="search-box">
+      <input id="start" placeholder="Starting Point">
+      <input id="end" placeholder="Destination">
+
+      <select id="transport">
+        <option>All Transport</option>
+        <option>Bus</option>
+        <option>Train</option>
+        <option>Jeepney</option>
+      </select>
+
+      <button onclick="findRoute()">Find Route</button>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="card">
+    <h3>🚀 Fast Routes</h3>
+    <p>Reach your destination quicker</p>
+  </div>
+
+  <div class="card">
+    <h3>💰 Affordable Travel</h3>
+    <p>Save money on every trip</p>
+  </div>
+
+  <div class="card">
+    <h3>🧭 Easy Navigation</h3>
+    <p>Step-by-step directions</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 TransitEase. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+
